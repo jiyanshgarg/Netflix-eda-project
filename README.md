@@ -18,5 +18,32 @@ Explore the dataset located in the "raw_netflix_data" directory, providing a ric
 ### 3. Insights based on finding
 ### 4. Recommendation
 
+## Tools Used:
+- Language - Python
+- Libraries - Pandas, Numpy, Seaborn, and Matplotlib
+
+## Key Finding:
+- Year 2015 marks the drastic surge in the content getting uploaded on Netflix. It continues the uptrend since then and 2019 marks the highest number of movies and TV shows added on the Netflix. Year 2020 and 2021 has seen the drop in content added on Netflix, possibly because of Pandemic. But still , TV shows content have not dropped as drastic as movies.
+
+- Since 2018, A drop in the movies is seen , but rise in TV shows is observed clearly. Being in continuous uptrend , TV shows surpassed the movies count in mid 2020. It shows the rise in popularity of tv shows in recent years. Netflix has movies from variety of directors. Around 4993 directors have their movies or tv shows on Netflix.
+
+- Netflix has movies from total 122 countries, United States being the highest contributor with almost 37% of all the content.
+
+- The release year for shows is concentrated in the range 2005-2021. 90 mins - 120 mins is the range of movie durations, excluding potential outliers.
+
+-1-3 seasons is the range for TV shows seasons, excluding potential outliers. Various ratings of content is available on Netflix, for the various viewers categories like kids, adults , families. Highest number of movies and TV shows are rated TV-MA (for mature audiences).
+
+## Recommendations:
+- Global Expansion:
+  * Strengthen India (movies) and Japan/Korea (TV shows)
+  * Develop local content for regional preferences
+  * Maintain US as diverse content hub
+- Production:
+  * Partner with top genre-specialized directors
+  * Balance new releases with strategic acquisitions
+  * Optimize for post-pandemic recovery
+
 ## Tableau Representation :-
 https://public.tableau.com/app/profile/jiyansh.garg/viz/NetflixDashboardAnalysis_17628395088820/Dashboard1?publish=yes 
+
+
